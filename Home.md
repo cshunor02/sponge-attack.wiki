@@ -21,4 +21,4 @@ This project was completed as part of the _Introduction to Data Security (IDaSec
          4. [Kleon's attack plan](https://github.com/cshunor02/sponge-attack/wiki/Kleon's-attack-plan)
          5. Peter's attack plan
 4. Summary and comparision of results
-5. Mitigation and ethical documentation
+5. [Mitigation and ethical documentation](https://github.com/cshunor02/sponge-attack/wiki/Mitigation-and-ethical-documentation)
