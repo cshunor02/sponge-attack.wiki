@@ -3,3 +3,22 @@
 This project was created by Bianka Nagy, Chandler Camarena, Hunor Csapó, Kleon Dósa and Péter Mihály Vörös.
 
 This project was completed as part of the _Introduction to Data Security (IDaSec)_ course. We do not recommend using the provided code or concepts in real-world applications, as doing so may violate terms of use.
+
+## Table of contents
+
+1. [Introduction](https://github.com/cshunor02/sponge-attack/wiki/Introduction)
+2. Documentation about self-hosting
+3. How to start the project
+    1. Inputs
+        1. Input types
+        2. Generating inputs
+    2. Attack templates
+        1. Attack types, descriptions
+    3. Goals and Results
+         1. Bianka's attack plan
+         2. Chandler's attack plan
+         3. Hunor's attack plan
+         4. Kleon's attack plan
+         5. Peter's attack plan
+4. Summary and comparision of results
+5. Mitigation and ethical documentation
