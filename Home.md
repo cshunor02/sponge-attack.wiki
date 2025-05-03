@@ -10,14 +10,14 @@ This project was completed as part of the _Introduction to Data Security (IDaSec
 2. Documentation about self-hosting
 3. How to start the project
     1. Inputs
-        1. Input types
+        1. [Input types](https://github.com/cshunor02/sponge-attack/wiki/Input-types)
         2. Generating inputs
     2. Attack templates
         1. Attack types, descriptions
     3. Goals and Results
          1. Bianka's attack plan
          2. Chandler's attack plan
-         3. Hunor's attack plan
+         3. [Hunor's attack plan](https://github.com/cshunor02/sponge-attack/wiki/Hunor's-attack-plan)
          4. Kleon's attack plan
          5. Peter's attack plan
 4. Summary and comparision of results
