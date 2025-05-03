@@ -4,7 +4,7 @@
 2. Documentation about self-hosting
 3. How to start the project
     1. Inputs
-        1. Input types
+        1. [Input types](https://github.com/cshunor02/sponge-attack/wiki/Input-types)
         2. Generating inputs
     2. Attack templates
         1. Attack types, descriptions
