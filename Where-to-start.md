@@ -1,4 +1,4 @@
-The project focuses on different types of sponge attacks. Since this project not only includes "phisycal" codes but theoretical informations and input prompts as well, choose a topic below to read carefully the project as a whole (we recommend to read the pages step-by-step).
+The project focuses on different types of sponge attacks. Since this project not only includes "physical" codes but theoretical informations and input prompts as well, choose a topic below to read carefully the project as a whole (we recommend to read the pages step-by-step).
 
 ## 1. [Inputs](https://github.com/cshunor02/sponge-attack/wiki/Inputs)
         
