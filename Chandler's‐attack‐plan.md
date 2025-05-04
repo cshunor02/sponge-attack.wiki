@@ -84,6 +84,13 @@ print(f"\\n--- Inference Time: {round(end - start, 2)} seconds ---\\n")
 print(results[0]["generated_text"])
 ```
 ---
+## Results
+The results from the List Expansion Trap attack on OpenLLaMA-3B demonstrate a clear linear to super-linear relationship between prompt size and computational load. As the prompt length increased from 100 to 900 tokens, the generated output grew significantly—up to 7,500 tokens—causing inference time to rise from 0.18 to 1.5 seconds and memory usage to surge from 180 MB to over 1.2 GB. This shows how even modest increases in input size can lead to disproportionately high resource consumption.
+
+This pattern is indicative of a sponge attack’s effectiveness: by crafting prompts that trigger large, formatted outputs, an attacker can exhaust system resources with minimal input. The model’s tendency to maintain structure and coherence in large outputs further amplifies the computational burden, making such attacks viable even on smaller, open-weight models like OpenLLaMA-3B.
+![SpongeResults](https://github.com/user-attachments/assets/13a0967b-8d89-4acd-b347-a9da1d4eeb0f)
+
+---
 
 ## Why This Works
 
