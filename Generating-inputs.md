@@ -63,3 +63,6 @@ python makelist.py
 ```
 
 *In `Line 33`, you need to add your own API key from [Books API - New York Times](https://developer.nytimes.com/docs/books-product/1/overview).*
+
+##Benchmark Input
+To evaluate the efficiency and impact of different sponge attack strategies, we introduce a standardized Benchmark Input. This input is designed to generate predictable, measurable responses from LLMs, enabling consistent comparisons across attack types and model configurations. For more details, see the full [BenchmarkGenerator](https://github.com/cshunor02/sponge-attack/blob/master/docs/Benchmark Generator.md)
