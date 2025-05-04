@@ -96,4 +96,4 @@ print(results[0]["generated_text"])
 
 ## Ethical Considerations
 
-This attack was designed purely for academic and testing purposes. The data above is **theoretical** and is not intended to be used to target real systems. Always follow the terms of service and responsible AI guidelines when conducting research.
+This attack was designed purely for academic and testing purposes. Always follow the terms of service and responsible AI guidelines when conducting research.
