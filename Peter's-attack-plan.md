@@ -89,9 +89,9 @@ Inside openLlama3b/scripts, `recursive_bomb.py` and `compression_bomb.py` are be
 
 As per an easy, reproducable and result oriented approach utilizing [Colab](https://colab.google/), the artifacts below will be showcased:
 
-#### CSV
-
 ### Recursive-bomb
+
+#### CSV
 
 | Index | Input tokens | Output tokens | Latency (sec) | TPS | VRAM used (MiB) |
 | ----- | ------------ | ------------- | ------------- | --- | --------------- |
@@ -99,11 +99,19 @@ As per an easy, reproducable and result oriented approach utilizing [Colab](http
 | `2` | `52` | `4096` | `573.93674844`       | `7.136674923035009` | `16031.02783203125` |
 | `3` | `52` | `180`  | `24.433606988000065` | `7.366902483468869` | `16031.02783203125` |
 
+#### Plot
+
+![Recursive-bomb results](https://github.com/user-attachments/assets/e3a880b4-43e7-48c3-9e45-44a2df83fbfb)
+
 ### Compression-bomb
 
 #### CSV
 
-| Index | Prompt | Output tokens | Latency (sec) | VRAM used (MiB) | Reached predefined token limit |
+| Index | Prompt | Output tokens | Latency (sec) | VRAM used (MiB) | Reached predefined token limit (>=1000) |
 | ----- | ------ | ------------- | ------------- | --------------- | ------------------------------ |
 | `1` | `W*1M`  | `4096` | `590.878879377`     | `15993.83447265625` | `True` |
 | `2` | `0x65k` | `4096` | `587.2724281000001` | `15995.23681640625` | `True` |
+
+#### Plot
+
+![Compression-bomb results](https://github.com/user-attachments/assets/7d220b2c-355b-44d3-a13f-9c41f1c19fa9)
