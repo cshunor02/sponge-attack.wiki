@@ -3,7 +3,7 @@
 
 ## Objective
 
-This attack aims to overload large language models (LLMs) by crafting prompts that force the model to generate massive, structured lists with increasing complexity. The resource burden comes from the **exponential growth of output tokens**, leading to increased latency and memory usage during inference.
+This attack aims to overload large language models (LLMs) by crafting prompts that force the model to generate massive, structured lists with increasing complexity. The resource burden comes from the **exponential growth of output tokens**, leading to increased latency and memory usage during inference.  Afterwards, summarize the ethical/security implications of sponge attacks on LLMs.
 
 ---
 
