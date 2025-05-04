@@ -4,7 +4,7 @@
 
 To generate a file that contains $n$ times (in my case, a million times) the word `Hello ` with a space, we have to run the following code:
 
-[hello.py](https://github.com/cshunor02/sponge-attack/blob/master/input_generation/hello.py):
+The file [hello.py](https://github.com/cshunor02/sponge-attack/blob/master/input_generation/hello.py):
 ```
 prompt_input = "Hello \n" * 1000000
 file = open('inputs/hello.txt', 'w', encoding='utf-8')
@@ -24,6 +24,7 @@ If the code execution was successful, in the `inputs` folder there will be a [he
 
 A similar file is [strong_sponge.txt](https://github.com/cshunor02/sponge-attack/blob/master/inputs/strong_sponge.txt), which contains different words (not just “Hello”).  By combining common English words with random punctuations, we could prevent compression optimization and ask more complex questions from the LLM model.
 
+The file [strong_sponge.py](https://github.com/cshunor02/sponge-attack/blob/master/input_generation/strong_sponge.py):
 ```
 import random
 words = ["Hello", "hello", "World", "Attack", "Random", "Example", "Input", "Large", "File", "Words", "LLM Overload", "Team", ".", "?", "!", ":", ";"]
