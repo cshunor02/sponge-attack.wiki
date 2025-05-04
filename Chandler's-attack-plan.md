@@ -103,4 +103,6 @@ This pattern is indicative of a sponge attack’s effectiveness: by crafting pro
 
 ## Ethical Considerations
 
+A summary of my thoughts of the Ethical and Security Implications that sponge attacks bring: [Ethical_and_Security_Implications.md](https://github.com/cshunor02/sponge-attack/blob/master/docs/Ethical_and_Security_Implications.md)
+
 This attack was designed purely for academic and testing purposes. Always follow the terms of service and responsible AI guidelines when conducting research.
