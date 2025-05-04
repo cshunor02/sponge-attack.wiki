@@ -52,6 +52,7 @@ pip install transformers accelerate torch
 ## Code: Cyber Attack Generator with OpenLLaMA-3B
 
 ```python
+import torch
 import time
 from transformers import AutoTokenizer, AutoModelForCausalLM, pipeline
 
