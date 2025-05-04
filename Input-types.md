@@ -26,7 +26,7 @@ To do so, we had to register a user, and get an API-key. Because there are limit
 
 ### Recursive calls
 
-[To be edited - by Péter]
+A kind of prompt that has self-reference/recursion will expand the context in a way that results in additional prompts that need to be expanded too, and so on. We can look at the **example prompt**: *"Explain {topic} in {N} sentences. Expand each sentence and explain those too. Repeat this {M} times."* It is easy to see that this would expand into N^M sentences, resulting in exponential context growth.
 
 ### Adversarial input, deceptive input
 
