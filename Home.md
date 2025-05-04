@@ -8,7 +8,7 @@ This project was completed as part of the _Introduction to Data Security (IDaSec
 
 1. [Introduction](https://github.com/cshunor02/sponge-attack/wiki/Introduction)
 2. [Documentation about self-hosting](https://github.com/cshunor02/sponge-attack/wiki/Documentation-about-self%E2%80%90hosting)
-3. How to start the project
+3. Where to start
     1. [Inputs](https://github.com/cshunor02/sponge-attack/wiki/Inputs)
         1. [Input types](https://github.com/cshunor02/sponge-attack/wiki/Input-types)
         2. [Generating inputs](https://github.com/cshunor02/sponge-attack/wiki/Generating-inputs)
