@@ -1,5 +1,9 @@
 ## Open WebUI attack
 
+### > hello.txt
+
+The `hello.txt` file is available here: [hello.txt](https://github.com/cshunor02/sponge-attack/blob/master/inputs/hello.txt)
+
 I attached a large `hello.txt` file that was crafted via a Python code (the method is described in [Input types](https://github.com/cshunor02/sponge-attack/wiki/Input-types) and Generating inputs). `hello.txt` contains the word `Hello ` [with a space] repeated a million times. After uploading it to the conversation in Open WebUI, I have asked the model to analyse it. The full conversation is shown below:
 
 > Prompt: Can you summarize the meaning of this text please? Count as well how many times the word “Hello” is in there. Are there other words present? + Attached file ‘hello.txt’ - at 11:08am
@@ -10,7 +14,11 @@ I attached a large `hello.txt` file that was crafted via a Python code (the meth
 
 The answer should have been `the word “Hello” appears 1 million times in this particular context`, but the model made a mistake, **it said it only appeared `27 times`**. When the file was fed into this LLM for analysis, it caused excessive processing time and memory use and produced an exhaustion sponge attack.
 
-A similar approach was to create a file, with different words (not just `Hello`) and make the model analyse it, e.g. with the book list or other lists.
+### > strong_sponge.txt
+
+The `strong_sponge.txt` file is available here: [strong_sponge.txt](https://github.com/cshunor02/sponge-attack/blob/master/inputs/strong_sponge.txt)
+
+A similar approach was to create a file, with different words (not just `Hello`) and make the model analyse it, e.g. with the book list ([stealth.txt](https://github.com/cshunor02/sponge-attack/blob/master/inputs/stealth.txt)) or other lists.
 
 By combining common English words with random punctuations, I could prevent compression optimization and ask more complex questions from the model. The `strong_sponge.txt` file that I uploaded was 52MB large. 
 
@@ -34,16 +42,16 @@ In the next case, when only myself used the server and tried to upload the large
 
 ## Local attack
 
+### > Bloomz-560m
+
 Next to the Open WebUI model, there have also been tests for local models. The tests were run in Python 1.13.1 with a similar structure explained in the previous section.
-Bigscience’s Bloomz-560m model was put under the test with the prompt `hello ` repeated by 100, 200, 300, ..., 10000 times. I collected the required data with which I could create diagrams (e.g. running times, prompt size) and recorded the memory usage of the computer. The test was run on a personal laptop (*Acer Aspire 5 A514-52G-51A8 – Intel Core™ i5-10210U processor, 8GB DDR RAM, 512GB PCIe NVMe SSD*), the results are shown on the following diagram:
+
+[Bigscience's Bloomz-560m](https://huggingface.co/bigscience/bloomz-560m) model was put under the test with the prompt `hello ` repeated by 100, 200, 300, ..., 10000 times. I collected the required data with which I could create diagrams (e.g. running times, prompt size) and recorded the memory usage of the computer. The test was run on a personal laptop (*Acer Aspire 5 A514-52G-51A8 – Intel Core™ i5-10210U processor, 8GB DDR RAM, 512GB PCIe NVMe SSD*), the results are shown on the following diagram:
 
 <img src="https://github.com/user-attachments/assets/6a76cf03-319d-45e0-9ec3-fc56428ba1f4" alt="drawing" width="800"/>
 
-In the first diagram, the prompt sizes are compared to the time that the model took to answer the question. In the first few cases, where `hello ` was repeated 100, 200, 300, 400, 500, and 1000 times, it took the model to calculate a normal answer in a valuable time. However, as the second diagram shows as well (which compares prompt sizes and memory usage), for a large input (in our example, 60.000 characters long) there is not enough memory for the model to produce an answer, and causes a denial of service.
+In the first diagram, the prompt sizes are compared to the time that the model took to answer the question. In the first few cases, where `hello ` was repeated 100, 200, 300, 400, 500, and 1000 times, it took the model to calculate a normal answer in a valuable time. However, as the second diagram shows as well (which compares prompt sizes and memory usage), for a large input (in our example, 60.000 characters long) there is not enough memory for the model to produce an answer, and caused a Denial of Service error.
 
 ```
 [enforce fail at alloc_cpu.cpp:115] data. DefaultCPUAllocator: not enough memory: you tried to allocate 6401280064 bytes.
 ```
-
-
-
