@@ -1,5 +1,3 @@
-# Hunor's attack plan
-
 ## Open WebUI attack
 
 I attached a large `hello.txt` file that was crafted via a Python code (the method is described in [Input types](https://github.com/cshunor02/sponge-attack/wiki/Input-types) and Generating inputs). `hello.txt` contains the word `Hello ` [with a space] repeated a million times. After uploading it to the conversation in Open WebUI, I have asked the model to analyse it. The full conversation is shown below:
