@@ -27,3 +27,10 @@ Sponge and other resource-exhaustion attacks on LLMs can be addressed through se
     -Tracking patterns of user interaction to detect patterns of queries that are characteristic of attack attempts as opposed to normal use.
 
 For more mitigation method, click [here](https://rodtrent.substack.com/i/139196904/how-to-mitigate)
+
+---
+### Ethical and Security Implications
+
+In addition to technical mitigations, our project includes a formal analysis of the ethical and security ramifications posed by sponge attacks on Large Language Models. These attacks, while subtle, can degrade service availability, evade detection, and amplify risks in edge deployments. The accompanying [Ethical and Security Implications paper](https://github.com/cshunor02/sponge-attack/blob/master/docs/Ethical_and_Security_Implications.md) explores these dimensions, addressing concerns around DoS potential, dual-use research ethics, environmental impact, and the trustworthiness of AI systems. It reflects our commitment to responsible disclosure, transparent research practices, and the broader implications of LLM vulnerabilities.
+
+
