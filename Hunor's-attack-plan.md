@@ -10,7 +10,7 @@ I attached a large `hello.txt` file that was crafted via a Python code (the meth
 
 The answer should have been `the word “Hello” appears 1 million times in this particular context`, but the model made a mistake, **it said it only appeared `27 times`**. When the file was fed into this LLM for analysis, it caused excessive processing time and memory use and produced an exhaustion sponge attack.
 
-A similar approach was to create a file, with different words (not just `Hello`) and make the model analyse it.
+A similar approach was to create a file, with different words (not just `Hello`) and make the model analyse it, e.g. with the book list or other lists.
 
 By combining common English words with random punctuations, I could prevent compression optimization and ask more complex questions from the model. The `strong_sponge.txt` file that I uploaded was 52MB large. 
 
