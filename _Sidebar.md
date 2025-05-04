@@ -5,7 +5,7 @@
 3. How to start the project
     1. Inputs
         1. [Input types](https://github.com/cshunor02/sponge-attack/wiki/Input-types)
-        2. Generating inputs
+        2. [Generating inputs](https://github.com/cshunor02/sponge-attack/wiki/Generating-inputs)
     2. Attack templates
         1. Attack types, descriptions
     3. Goals and Results
