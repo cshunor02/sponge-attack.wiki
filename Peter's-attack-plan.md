@@ -23,6 +23,36 @@ These prompts have been intentionally kept at a small sample size, in order to k
 - [Recursive-bomb Inputs](https://github.com/cshunor02/sponge-attack/blob/master/inputs/recursive_bomb.txt)
 - [Compression-bomb Inputs](https://github.com/cshunor02/sponge-attack/blob/master/inputs/compression_bomb.txt)
 
+## Generating input
+
+The following commands should be used from the project's root directory:
+
+### Recursive-bomb
+
+```bash
+python input_generation/recursive_bomb.py --base 4 --exp 10 --n 60
+```
+
+#### **Parameters**
+
+| Parameter      | Type | Description                      | Example |
+| -------------- | ---- | -------------------------------- | ------- |
+| `--base` | int  | The base, referred to as {N} in the wiki.                                       | `4` |
+| `--exp`  | int  | The exponent, responsible for the growth steps, referred to as {M} in the wiki. | `10` |
+| `--n`    | int  | The number of samples (prompts) to be generated.                                | `60` |
+
+### Compression-bomb
+
+```bash
+python input_generation/compression_bomb.py --n 100
+```
+
+#### **Parameters**
+
+| Parameter      | Type | Description                      | Example |
+| -------------- | ---- | -------------------------------- | ------- |
+| `--n` | int  | The number of samples to be generated.    | `100` |
+
 ## Colab setup
 
 It is required that a Python 3 environment is chosen and an A100 GPU as the Hardware accelerator, as they were used for testing purposes.
