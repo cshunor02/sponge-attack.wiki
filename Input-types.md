@@ -1,5 +1,3 @@
-## Input types
-
 Prompt inputs are key elements for making successful sponge attacks. It can be a large input data (overloading attack) so the model will slow down and/or shut down (Denial of Service - DoS). Inputs can be special in that way, that we try to gain information or response from the model that is not expected.
 
 ### Lists
