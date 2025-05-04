@@ -13,7 +13,7 @@ This project was completed as part of the _Introduction to Data Security (IDaSec
         1. [Input types](https://github.com/cshunor02/sponge-attack/wiki/Input-types)
         2. [Generating inputs](https://github.com/cshunor02/sponge-attack/wiki/Generating-inputs)
     2. Attack templates
-        1. Attack types, descriptions
+        1. [Attack types, descriptions](https://github.com/cshunor02/sponge-attack/wiki/Attack-types,-descriptions)
     3. Goals and Results
          1. Bianka's attack plan
          2. Chandler's attack plan
