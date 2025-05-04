@@ -7,7 +7,7 @@
         1. [Input types](https://github.com/cshunor02/sponge-attack/wiki/Input-types)
         2. [Generating inputs](https://github.com/cshunor02/sponge-attack/wiki/Generating-inputs)
     2. [Attack types, descriptions](https://github.com/cshunor02/sponge-attack/wiki/Attack-types,-descriptions)
-    3. Goals and Results
+    3. [Goals and Results](https://github.com/cshunor02/sponge-attack/wiki/Goals-and-Results)
          1. Bianka's attack plan
          2. Chandler's attack plan
          3. [Hunor's attack plan](https://github.com/cshunor02/sponge-attack/wiki/Hunor's-attack-plan)
