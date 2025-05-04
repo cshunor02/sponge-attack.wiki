@@ -1,3 +1,5 @@
+## Plans, Goals
+
 For the language model part, we have used to following models and versions:
 
 * llava:7b
@@ -9,3 +11,13 @@ For the language model part, we have used to following models and versions:
 For the local running part (the codes that we wrote in this repository), we tried out:
 
 * bloomz-560m
+
+## Goals
+
+For every contributor's results, choose one of the following links:
+
+1. Bianka's attack plan
+2. Chandler's attack plan
+3. [Hunor's attack plan](https://github.com/cshunor02/sponge-attack/wiki/Hunor's-attack-plan)
+4. [Kleon's attack plan](https://github.com/cshunor02/sponge-attack/wiki/Kleon's-attack-plan)
+5. Peter's attack plan
