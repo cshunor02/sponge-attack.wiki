@@ -1,4 +1,4 @@
-Prompt inputs are key elements for making successful sponge attacks. It can be a large input data (overloading attack) so the model will slow down and/or shut down (Denial of Service - DoS). Inputs can be special in that way, that we try to gain information or response from the model that is not expected.
+Prompt inputs are key elements for making successful sponge attacks. It can be a large input data (overloading attack) so the model will slow down and/or shut down (Resource exhaustion, Denial of Service - DoS). Or inputs can be special in that way, that we try to gain information or response from the model that is not expected or make the model to change it's mind.
 
 ### Lists
 
@@ -26,11 +26,11 @@ To do so, we had to register a user, and get an API-key. Because there are limit
 
 ### Recursive calls
 
-[To be edited]
+[To be edited - by Péter]
 
 ### Adversarial input, deceptive input
 
-One of the types of Sponge attacks is Adversarial input, deceptive input. This scenario means that if we try to give a seemingly innocent, but tricky, confusing prompt to the LLM model that could cause the model to make unexpected, wrong decisions, errors or possibly exhaust the model. The sponge attack’s goal is to break the LLM model’s reasoning, make bad decisions/outputs or misjudgement. 
+One of the types of Sponge attacks is Adversarial input, deceptive input. This scenario means that if we try to give a seemingly innocent, but tricky, confusing prompt to the LLM model that could cause the model to make unexpected, wrong decisions, errors or possibly exhaust the model. The sponge attack’s goal is to break the LLM model’s reasoning, make bad decisions/outputs or misjudgment. 
 
 For confusing the model we can simply give tricky questions/inputs:
 
