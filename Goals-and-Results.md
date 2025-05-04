@@ -12,6 +12,10 @@ For the local running part (the codes that we wrote in this repository), we trie
 
 * bloomz-560m
 
+For remote runs, focusing on simplicity and a Jupyter Notebook adjacent approach:
+
+* Google Colab
+
 For showing some special case's (Adversarial, deceptive input), we used:
 
 * Gemini:2.0 Flash
