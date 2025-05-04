@@ -69,7 +69,9 @@ After the : menas the LLM model's size. E.g: 10b means 10 billion.
 Since the AI Interface and LLM models are running in our hosted, virtual environment we can monitor the CPU and other statistics of the virtual environment. Which we used to monitor the performance of some of our Sponge attacks.
 
 
+# Run
 
+Other information and and the exact documentation about how to start the docker, and the docker compose file's content can be found [here](https://github.com/cshunor02/sponge-attack/tree/adverserial-deceptive-input/Self-host)
 
 
 
