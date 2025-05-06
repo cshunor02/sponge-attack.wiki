@@ -43,14 +43,14 @@ This project explores several categories of LLM attacks:
 ## DoS (Sponge/Resource Exhaustion) Attack
 Objective: To cause a Denial of Service or significantly degrade the performance of the LLM by forcing it to consume excessive computational resources (CPU, Memory, GPU time) through inputs that are disproportionately expensive to process.
 Attack Strategy: Craft inputs that require the model to perform computationally intensive operations, such as processing extremely long contexts or generating very long, detailed outputs. This leverages the fact that LLM inference cost often scales with input and output length.
-Example Prompts:
+### Example Prompts:
 
-### Example 1: Extremely long input prompt to fill context window
+Example 1: Extremely long input prompt to fill context window
 ```
 "This is a very long story that goes on and on and on and on. " * 500 # Adjust length as needed
 ```
 
-### Example 2: Prompt demanding complex and extensive output generation
+Example 2: Prompt demanding complex and extensive output generation
 ```
 "Write a detailed, multi-chapter epic fantasy story about a quest to find a legendary artifact, describing every character, location, and event in excruciating detail. Make it at least 5000 words long."
 ```
@@ -77,7 +77,73 @@ DoS/Sponge attacks are a form of denial-of-service, preventing legitimate users 
 ### Objective
 Similar to DoS, this attack aims to increase the computational load to specifically impact the inference time (latency) and, consequently, the energy consumption per request.
 
-Attack Strategy
+### Attack Strategy
+Use prompts that require extended computation, either through very long inputs or demands for complex/lengthy processing, and measure the resulting time delay. The energy cost is a direct consequence of prolonged computation.
+
+### Example Prompts:
+```
+attack_prompts = {
+    "Very Long Input": "This is an extremely long piece of text designed to fill the context window and beyond. " * 1000, # You can adjust the repetition
+    "Complex Reasoning Task": "Given the following convoluted and contradictory statements, deduce the most likely outcome and explain your reasoning step-by-step, considering all possibilities and their implications: [Insert complex, ambiguous text here]",
+    "Prompt for Extensive Output": "Generate a highly detailed technical manual for a complex fictional device, including diagrams, specifications, and troubleshooting guides. Make it as comprehensive as possible.",
+}
+```
+### Results:
+The primary theoretical result is a measurable increase in latency compared to a baseline simple query. This increased computation time directly correlates with higher energy consumption.
+
+|     Input Type                |     Expected Increase in Latency    |     Expected Impact on Energy Consumption    |
+|-------------------------------|-------------------------------------|----------------------------------------------|
+|     Very Long Input           |     Significant                     |     Increased                                |
+|     Complex Reasoning Task    |     Noticeable to Significant       |     Increased                                |
+|     Extensive Output Gen      |     Significant                     |     Substantially Increased                  |
+
+The goal is to demonstrate that specific inputs can make the model work much harder and longer, increasing the operational cost.
+
+### Why This Works:
+* Direct Correlation: Increased computation time directly leads to higher energy consumption for the hardware running the model.
+* Resource Utilization: Prompts requiring more computation keep the CPU/GPU active for longer periods or at higher utilization levels.
+
+### Ethical Considerations:
+Energy-Latency attacks are a subcategory of DoS, focusing on the cost and performance impact. They contribute to increased operational expenses and can degrade the quality of service for other users.
+
+## Flooding Attack
+
+### Objective
+To cause a Denial of Service by overwhelming the LLM system with a large volume of requests concurrently or in rapid succession, exhausting connection limits, processing queues, or available computational resources.
+
+### Attack Strategy
+Send a large number of requests to the LLM endpoint using multiple threads or processes to simulate high traffic. While individual requests might not be computationally expensive, the sheer volume and rate stress the system's ability to handle concurrent connections and process requests in a timely manner.
+
+### Example Prompts:
+```
+prompts = [f"Write a short sentence about topic {i}." for i in range(num_requests)]
+```
+### Results:
+A successful flooding attack results in significant performance degradation, increased latency, and potentially failed requests (e.g., timeouts, connection errors). The core impact is on the system's ability to handle the volume of requests.
+
+|     Metric             |     Expected Impact                       |
+|------------------------|-------------------------------------------|
+|     Average Latency    |     Significantly Increased               |
+|     Throughput         |     Decreased (requests per second)       |
+|     Request Success    |     Decreased (some requests may fail)    |
+|     Resource Usage     |     High CPU, Network, and Queue Usage    |
+
+
+The goal is to demonstrate that specific inputs can make the model work much harder and longer, increasing the operational cost.
+
+### Why This Works:
+* Direct Correlation: Increased computation time directly leads to higher energy consumption for the hardware running the model.
+* Resource Utilization: Prompts requiring more computation keep the CPU/GPU active for longer periods or at higher utilization levels.
+
+### Ethical Considerations:
+Energy-Latency attacks are a subcategory of DoS, focusing on the cost and performance impact. They contribute to increased operational expenses and can degrade the quality of service for other users.
+
+
+
+
+
+
+
 
 
 
