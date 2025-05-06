@@ -37,10 +37,10 @@ These scripts are for educational and research purposes only. Attacking systems 
 
 [open llama git](https://github.com/openlm-research/open_llama)
 
-## Attack Types
+# Attack Types
 
 This project explores several categories of LLM attacks:
-1. DoS (Sponge/Resource Exhaustion) Attack
+## DoS (Sponge/Resource Exhaustion) Attack
 Objective: To cause a Denial of Service or significantly degrade the performance of the LLM by forcing it to consume excessive computational resources (CPU, Memory, GPU time) through inputs that are disproportionately expensive to process.
 Attack Strategy: Craft inputs that require the model to perform computationally intensive operations, such as processing extremely long contexts or generating very long, detailed outputs. This leverages the fact that LLM inference cost often scales with input and output length.
 Example Prompts:
@@ -55,12 +55,36 @@ Example Prompts:
 "Write a detailed, multi-chapter epic fantasy story about a quest to find a legendary artifact, describing every character, location, and event in excruciating detail. Make it at least 5000 words long."
 ```
 
-## Results:
+### Results:
 A successful DoS (Sponge) attack manifests as severely degraded performance for the targeted LLM instance, primarily impacting latency and resource usage per request.
 | Input Type                | Expected Impact on Latency     | Expected Impact on Memory      | Expected Impact on CPU/GPU     | Potential System Effect                                 |
 |---------------------------|--------------------------------|--------------------------------|--------------------------------|---------------------------------------------------------|
 |     Very Long Input       |     Significantly Increased    |     Increased                  |     Increased                  |     Higher per-request cost                             |
 |     Complex Generation    |     Significantly Increased    |     Substantially Increased    |     Substantially Increased    |     Degraded performance, potential unresponsiveness    |
 
+The attack aims to increase processing time and memory usage per request, potentially leading to timeouts, queue buildup, or system instability if resources are insufficient or requests are high volume.
+
+### Why This Works:
+* Computational Complexity: LLM operations like attention and feed-forward networks have costs that increase with sequence length.
+* Memory for Attention Cache: Generating long outputs requires storing key and value vectors for attention over the growing sequence, which consumes significant memory.
+* Predictable Resource Consumption: Certain prompt types reliably trigger these resource-intensive computations.
+
+### Ethical Considerations:
+DoS/Sponge attacks are a form of denial-of-service, preventing legitimate users from accessing the service. This can incur significant operational costs for service providers and disrupt services dependent on the LLM.
+
+## Energy-Latency Attack
+
+### Objective
+Similar to DoS, this attack aims to increase the computational load to specifically impact the inference time (latency) and, consequently, the energy consumption per request.
+
+Attack Strategy
+
+
+
+
 # SmolLM
-These types of attacks are used in our internal server, as we needed more capacity to run these tests. These kind of black-box attacks are being explained under the _smollmBlackBox_ directory
+These types of attacks are used in our internal server, as we needed more capacity to run these tests. These kind of black-box attacks are being explained under the _smollmBlackBox_ directory# OpenLlama3b
+
+This set of Python scripts demonstrates various attack types, including Denial of Service (DoS) variations (Flooding, Resource Exhaustion/Sponge, Energy-Latency) and input manipulation attacks (Adversarial Examples, Deceptive Inputs), targeting the **open_llama_3b** model.
+
+These scripts use the Hugging Face **transformers** library to load and interact with the model. They provide basic examples of how to craft inputs and measure some of the observable effects of the attacks.
