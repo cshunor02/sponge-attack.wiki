@@ -34,6 +34,7 @@ The paper presents two variants of sponge attacks: one utilizing a genetic algor
 Summary:
 
 The paper titled "Energy-latency attacks via sponge poisoning" introduces a novel training-time attack called sponge poisoning, which aims to degrade the energy efficiency and prediction latency of neural networks. The authors demonstrate that by strategically poisoning the training data, they can induce neural networks to consume more energy and exhibit higher latency during inference. This approach contrasts with traditional adversarial attacks that focus on misclassification, highlighting a new avenue for evaluating the robustness of machine learning systems in terms of resource consumption and performance.
+
 ## 5.
 
 ## 6.
@@ -43,5 +44,16 @@ The paper titled "Energy-latency attacks via sponge poisoning" introduces a nove
 ## 8.
 
 ## 9.
+[Energy-Latency Attacks to On-Device Neural Networks via Sponge Poisoning](https://arxiv.org/abs/2305.03888)
+
+Summary:
+
+Recent advancements have made it possible to deploy deep learning applications on mobile devices, but these models are susceptible to specific attacks that exploit their limited resources. 
+
+The document focuses on the vulnerability of on-device neural networks to energy-latency attacks through sponge poisoning, highlighting the implications for mobile device processors and the need for improved defense mechanisms. Sponge poisoning attacks are introduced, which target mobile device processors to increase energy consumption during inference.
 
 ## 10.
+[Energy-Latency Attacks: A New Adversarial Threat to Deep Learning](https://arxiv.org/html/2503.04963v1)
+
+Summary:
+
