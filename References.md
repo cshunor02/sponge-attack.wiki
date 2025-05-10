@@ -56,9 +56,9 @@ SkipSponge modifies biases in layers preceding sparsity-inducing operations usin
 ## 7.
 [Understanding Model Denial of Service: The Rise of Sponge Attacks on LLMs](https://stayrelevant.globant.com/en/technology/cybersecurity/increase-denial-service-attacks/)
 
-This article covers the increasing menace of "sponge attacks," a sophisticated denial-of-service specifically aimed at Large Language Models (LLMs). The attacks exploit the computational capabilities of LLMs by flooding them with inordinately complex or long inputs. This manipulation can severely degrade performance, consume disproportionate resources, and ultimately lead to system outages or unresponsiveness.
+This article covers the increasing menace of "sponge attacks," a sophisticated denial-of-service specifically aimed at Large Language Models (LLMs). The attacks exploit the computational capabilities of LLMs by flooding them with extremely complex or long inputs. This manipulation can severely degrade performance, consume disproportionate resources, and ultimately lead to system outages or unresponsiveness (shutdown).
 
-The article highlights the risk of devastating business disruption and operational disruption if breached by these AI systems. To respond to this new threat, the paper suggests adequate security controls like robust input validation, intentional resource consumption capping, and utilization of API rate limiting, all essential to ensure the integrity and availability of LLM-based applications.
+Furthermore, it details various forms and scenarios of these attacks, also highlighting the risk of devastating business and operational disruption if breached by these AI-specific attacks. To respond to this new threat, the page suggests adequate security controls like robust input validation, intentional resource consumption capping, and utilization of API rate limiting, all essential to ensure the integrity and availability of LLM-based applications.
 
 ## 8.
 [GenAI-Based Application Security 101](https://www.legitsecurity.com/blog/genai-based-application-security-101)
