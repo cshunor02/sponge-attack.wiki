@@ -54,6 +54,9 @@ The paper introduces SkipSponge, a stealthy sponge attack that alters parameters
 SkipSponge modifies biases in layers preceding sparsity-inducing operations using only 1% of training data, causing up to 13% energy increase on image classifiers, GANs, and autoencoders while maintaining output quality.
 
 ## 7.
+[Understanding Model Denial of Service: The Rise of Sponge Attacks on LLMs]
+
+The article discusses the increasing threat of "sponge attacks," a type of denial-of-service attack, as a particular weakness against Large Language Models (LLMs). "Sponge attacks" exploit the vulnerabilities of LLMs by filling them with heavy inputs, causing performance degradation and system compromise. The article emphasizes the critical need for guards like input validation, resource limiting, and API rate limiting to protect these crucial AI systems from significant operational impacts.
 
 ## 8.
 
