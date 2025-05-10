@@ -54,11 +54,14 @@ The paper introduces SkipSponge, a stealthy sponge attack that alters parameters
 SkipSponge modifies biases in layers preceding sparsity-inducing operations using only 1% of training data, causing up to 13% energy increase on image classifiers, GANs, and autoencoders while maintaining output quality.
 
 ## 7.
-[Understanding Model Denial of Service: The Rise of Sponge Attacks on LLMs]
+[Understanding Model Denial of Service: The Rise of Sponge Attacks on LLMs](https://stayrelevant.globant.com/en/technology/cybersecurity/increase-denial-service-attacks/)
 
-The article discusses the increasing threat of "sponge attacks," a type of denial-of-service attack, as a particular weakness against Large Language Models (LLMs). "Sponge attacks" exploit the vulnerabilities of LLMs by filling them with heavy inputs, causing performance degradation and system compromise. The article emphasizes the critical need for guards like input validation, resource limiting, and API rate limiting to protect these crucial AI systems from significant operational impacts.
+This article covers the increasing menace of "sponge attacks," a sophisticated denial-of-service specifically aimed at Large Language Models (LLMs). The attacks exploit the computational capabilities of LLMs by flooding them with inordinately complex or long inputs. This manipulation can severely degrade performance, consume disproportionate resources, and ultimately lead to system outages or unresponsiveness. The article highlights the risk of devastating business disruption and operational disruption if breached by these AI systems. To respond to this new threat, the paper suggests adequate security controls like robust input validation, intentional resource consumption capping, and utilization of API rate limiting, all essential to ensure the integrity and availability of LLM-based applications.
 
 ## 8.
+[GenAI-Based Application Security 101](https://www.legitsecurity.com/blog/genai-based-application-security-101)
+
+This Legit Security piece identifies the immediate challenge of securing applications built on Generative AI (GenAI), particularly those powered by Large Language Models (LLMs). It mentions that complete security in this area demands deep insight into GenAI's unique architecture and its ever-shifting risk landscape. The piece emphasizes the sheer magnitude of vulnerabilities, ranging from injection attacks and data poisoning to supply chain vulnerabilities, which can compromise the integrity and trustworthiness of such cutting-edge AI systems. The potential of severe operational interruption and data compromises in case the mission-critical GenAI apps go unattended is a dominant concern. To better counter these on-rising threats, the article advocates for good security controls like securing vector databases and plugins, stringent rate limiting, and being cautious with prompt engineering, all of which are needed to guard the resiliency and trustworthiness of GenAI deployments.
 
 ## 9.
 [Energy-Latency Attacks to On-Device Neural Networks via Sponge Poisoning](https://arxiv.org/abs/2305.03888)
