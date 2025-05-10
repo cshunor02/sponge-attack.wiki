@@ -36,8 +36,22 @@ Summary:
 The paper titled "Energy-latency attacks via sponge poisoning" introduces a novel training-time attack called sponge poisoning, which aims to degrade the energy efficiency and prediction latency of neural networks. The authors demonstrate that by strategically poisoning the training data, they can induce neural networks to consume more energy and exhibit higher latency during inference. This approach contrasts with traditional adversarial attacks that focus on misclassification, highlighting a new avenue for evaluating the robustness of machine learning systems in terms of resource consumption and performance.
 
 ## 5.
+[Beyond PhantomSponges: Enhancing Sponge Attack on Object Detection Models](https://dl.acm.org/doi/pdf/10.1145/3649403.3656485)
+
+Summary:
+
+The article mentions the importance of the rapid adoption of deep learning models, and why it is required to analyse various attack types. This paper specially introduces an enhanced version of the PhantomSponges attack by Shapira et al.
+
+By modifying the bounding box area loss term to directly reduce Intersection over Union, the attack make the computational load worse during NMS. Experiments on the Berkeley Deep Drive dataset demonstrated a 550% increase in NMS time for YOLOv5-small models under certain conditions.
 
 ## 6.
+[The SkipSponge Attack: Sponge Weight Poisoning of Deep Neural Networks](https://arxiv.org/html/2402.06357v4)
+
+The paper introduces SkipSponge, a stealthy sponge attack that alters parameters of pre-trained deep neural networks to increase energy consumption during inference.
+
+> SkipSponge is the first sponge attack that is performed directly on the parameters of a pre-trained model using only a few data samples.
+
+SkipSponge modifies biases in layers preceding sparsity-inducing operations using only 1% of training data, causing up to 13% energy increase on image classifiers, GANs, and autoencoders while maintaining output quality.
 
 ## 7.
 
